@@ -1,0 +1,20 @@
+{
+  "name": "wordladder-data",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Word lists, word-ladder graph statistics and the reproducible pipeline behind wordladder.games",
+  "license": "SEE LICENSE IN LICENSES.md",
+  "scripts": {
+    "data:fetch": "tsx tools/data/fetch.ts",
+    "data:build": "tsx tools/data/build.ts",
+    "data:stats": "tsx tools/data/stats.ts",
+    "data": "tsx tools/data/fetch.ts && tsx tools/data/build.ts && tsx tools/data/stats.ts",
+    "data:ru": "tsx tools/data/fetch.ts --lang=ru && tsx tools/data/build-ru.ts && tsx tools/data/stats.ts --lang=ru"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "@types/node": "^22.20.5"
+  }
+}

@@ -1,0 +1,1331 @@
+{
+  "lang": "en",
+  "generatedBy": "npm run data (tools/data/stats.ts)",
+  "definitions": {
+    "move": "one letter changed; a ladder from A to B with k moves has k+1 words",
+    "big": "full validation list (ENABLE + SCOWL<=70, minus blocklist)",
+    "common": "words with SCOWL tier <= 35; graph induced on common words only",
+    "diameter": "longest shortest ladder between two connected words (exact, all-pairs BFS)",
+    "meanDistance": "exact mean shortest ladder length over all unordered pairs in the largest component",
+    "isolated": "words with zero one-letter neighbours"
+  },
+  "lengths": {
+    "3": {
+      "asset": {
+        "file": "/lex/en/3.txt",
+        "bytes": 4367,
+        "gzip": 2530
+      },
+      "big": {
+        "words": 1010,
+        "edges": 8184,
+        "meanDegree": 16.21,
+        "isolated": 5,
+        "isolatedShare": 0.005,
+        "components": 6,
+        "componentsSize2Plus": 1,
+        "largestComponent": 1005,
+        "largestShare": 0.995,
+        "secondComponent": 1,
+        "diameter": 10,
+        "diameterPairs": 1,
+        "diameterExamples": [
+          [
+            "oxy",
+            "qua"
+          ]
+        ],
+        "diameterLadder": [
+          "oxy",
+          "oxo",
+          "oho",
+          "who",
+          "woo",
+          "woe",
+          "doe",
+          "due",
+          "duo",
+          "quo",
+          "qua"
+        ],
+        "meanDistance": 3.538,
+        "distanceHistogram": {
+          "1": 8184,
+          "2": 66543,
+          "3": 198766,
+          "4": 136414,
+          "5": 69451,
+          "6": 21859,
+          "7": 3038,
+          "8": 241,
+          "9": 13,
+          "10": 1
+        },
+        "mostConnected": [
+          [
+            "tat",
+            34
+          ],
+          [
+            "pat",
+            33
+          ],
+          [
+            "say",
+            32
+          ],
+          [
+            "tap",
+            32
+          ],
+          [
+            "bat",
+            31
+          ],
+          [
+            "gat",
+            31
+          ],
+          [
+            "hat",
+            31
+          ],
+          [
+            "lat",
+            31
+          ],
+          [
+            "mat",
+            31
+          ],
+          [
+            "mot",
+            31
+          ]
+        ]
+      },
+      "common": {
+        "words": 478,
+        "edges": 2390,
+        "meanDegree": 10,
+        "isolated": 10,
+        "isolatedShare": 0.0209,
+        "components": 13,
+        "componentsSize2Plus": 3,
+        "largestComponent": 464,
+        "largestShare": 0.9707,
+        "secondComponent": 2,
+        "diameter": 12,
+        "diameterPairs": 2,
+        "diameterExamples": [
+          [
+            "egg",
+            "flu"
+          ],
+          [
+            "flu",
+            "ivy"
+          ]
+        ],
+        "diameterLadder": [
+          "egg",
+          "ego",
+          "ago",
+          "ado",
+          "add",
+          "aid",
+          "bid",
+          "bad",
+          "sad",
+          "say",
+          "sly",
+          "fly",
+          "flu"
+        ],
+        "meanDistance": 3.899,
+        "distanceHistogram": {
+          "1": 2388,
+          "2": 12943,
+          "3": 32680,
+          "4": 31233,
+          "5": 12628,
+          "6": 8325,
+          "7": 4350,
+          "8": 1938,
+          "9": 770,
+          "10": 131,
+          "11": 28,
+          "12": 2
+        },
+        "mostConnected": [
+          [
+            "cot",
+            21
+          ],
+          [
+            "pat",
+            21
+          ],
+          [
+            "pay",
+            21
+          ],
+          [
+            "say",
+            21
+          ],
+          [
+            "cow",
+            20
+          ],
+          [
+            "pap",
+            20
+          ],
+          [
+            "pet",
+            20
+          ],
+          [
+            "pan",
+            19
+          ],
+          [
+            "way",
+            19
+          ],
+          [
+            "bay",
+            18
+          ]
+        ]
+      }
+    },
+    "4": {
+      "asset": {
+        "file": "/lex/en/4.txt",
+        "bytes": 20173,
+        "gzip": 10643
+      },
+      "big": {
+        "words": 3969,
+        "edges": 21383,
+        "meanDegree": 10.78,
+        "isolated": 68,
+        "isolatedShare": 0.0171,
+        "components": 78,
+        "componentsSize2Plus": 10,
+        "largestComponent": 3879,
+        "largestShare": 0.9773,
+        "secondComponent": 3,
+        "diameter": 17,
+        "diameterPairs": 9,
+        "diameterExamples": [
+          [
+            "inch",
+            "unau"
+          ],
+          [
+            "atom",
+            "unau"
+          ],
+          [
+            "guru",
+            "unau"
+          ],
+          [
+            "unau",
+            "whoa"
+          ],
+          [
+            "opah",
+            "unau"
+          ]
+        ],
+        "diameterLadder": [
+          "inch",
+          "itch",
+          "etch",
+          "each",
+          "eath",
+          "eats",
+          "hats",
+          "hits",
+          "aits",
+          "ants",
+          "anti",
+          "inti",
+          "into",
+          "unto",
+          "unco",
+          "unci",
+          "unai",
+          "unau"
+        ],
+        "meanDistance": 5.254,
+        "distanceHistogram": {
+          "1": 21369,
+          "2": 153794,
+          "3": 665429,
+          "4": 1626511,
+          "5": 2095949,
+          "6": 1513026,
+          "7": 851320,
+          "8": 358473,
+          "9": 134160,
+          "10": 54983,
+          "11": 25170,
+          "12": 12422,
+          "13": 5876,
+          "14": 2275,
+          "15": 532,
+          "16": 83,
+          "17": 9
+        },
+        "mostConnected": [
+          [
+            "care",
+            33
+          ],
+          [
+            "bats",
+            32
+          ],
+          [
+            "dore",
+            32
+          ],
+          [
+            "lats",
+            32
+          ],
+          [
+            "pats",
+            32
+          ],
+          [
+            "pins",
+            32
+          ],
+          [
+            "core",
+            31
+          ],
+          [
+            "mats",
+            31
+          ],
+          [
+            "sees",
+            31
+          ],
+          [
+            "taps",
+            31
+          ]
+        ]
+      },
+      "common": {
+        "words": 1874,
+        "edges": 7111,
+        "meanDegree": 7.59,
+        "isolated": 64,
+        "isolatedShare": 0.0342,
+        "components": 84,
+        "componentsSize2Plus": 20,
+        "largestComponent": 1748,
+        "largestShare": 0.9328,
+        "secondComponent": 7,
+        "diameter": 17,
+        "diameterPairs": 1,
+        "diameterExamples": [
+          [
+            "amen",
+            "whoa"
+          ]
+        ],
+        "diameterLadder": [
+          "amen",
+          "omen",
+          "oven",
+          "even",
+          "eves",
+          "eyes",
+          "byes",
+          "bees",
+          "sees",
+          "seep",
+          "step",
+          "stop",
+          "shop",
+          "ship",
+          "whip",
+          "whim",
+          "whom",
+          "whoa"
+        ],
+        "meanDistance": 5.561,
+        "distanceHistogram": {
+          "1": 7047,
+          "2": 35017,
+          "3": 114693,
+          "4": 257501,
+          "5": 382941,
+          "6": 320541,
+          "7": 202149,
+          "8": 121015,
+          "9": 55509,
+          "10": 20159,
+          "11": 7052,
+          "12": 2395,
+          "13": 665,
+          "14": 146,
+          "15": 38,
+          "16": 9,
+          "17": 1
+        },
+        "mostConnected": [
+          [
+            "pats",
+            21
+          ],
+          [
+            "care",
+            20
+          ],
+          [
+            "core",
+            20
+          ],
+          [
+            "mare",
+            20
+          ],
+          [
+            "mate",
+            20
+          ],
+          [
+            "sear",
+            20
+          ],
+          [
+            "pans",
+            19
+          ],
+          [
+            "pare",
+            19
+          ],
+          [
+            "seed",
+            19
+          ],
+          [
+            "wine",
+            19
+          ]
+        ]
+      }
+    },
+    "5": {
+      "asset": {
+        "file": "/lex/en/5.txt",
+        "bytes": 53032,
+        "gzip": 25977
+      },
+      "big": {
+        "words": 8784,
+        "edges": 25257,
+        "meanDegree": 5.75,
+        "isolated": 756,
+        "isolatedShare": 0.0861,
+        "components": 923,
+        "componentsSize2Plus": 167,
+        "largestComponent": 7542,
+        "largestShare": 0.8586,
+        "secondComponent": 20,
+        "diameter": 30,
+        "diameterPairs": 3,
+        "diameterExamples": [
+          [
+            "iller",
+            "nylon"
+          ],
+          [
+            "genro",
+            "iller"
+          ],
+          [
+            "iller",
+            "parol"
+          ]
+        ],
+        "diameterLadder": [
+          "iller",
+          "idler",
+          "idles",
+          "isles",
+          "islet",
+          "inlet",
+          "unlet",
+          "unlit",
+          "uplit",
+          "split",
+          "spait",
+          "spail",
+          "snail",
+          "snarl",
+          "gnarl",
+          "gnars",
+          "gears",
+          "rears",
+          "reads",
+          "redds",
+          "redos",
+          "redon",
+          "radon",
+          "racon",
+          "macon",
+          "mason",
+          "meson",
+          "melon",
+          "pelon",
+          "pylon",
+          "nylon"
+        ],
+        "meanDistance": 8.001,
+        "distanceHistogram": {
+          "1": 24887,
+          "2": 130585,
+          "3": 508104,
+          "4": 1373784,
+          "5": 2616101,
+          "6": 3746596,
+          "7": 4431954,
+          "8": 4482491,
+          "9": 3866326,
+          "10": 2837814,
+          "11": 1834351,
+          "12": 1103016,
+          "13": 632775,
+          "14": 358479,
+          "15": 211510,
+          "16": 125459,
+          "17": 70045,
+          "18": 38878,
+          "19": 21778,
+          "20": 11652,
+          "21": 5588,
+          "22": 2674,
+          "23": 1249,
+          "24": 559,
+          "25": 259,
+          "26": 125,
+          "27": 44,
+          "28": 18,
+          "29": 7,
+          "30": 3
+        },
+        "mostConnected": [
+          [
+            "cares",
+            37
+          ],
+          [
+            "cores",
+            31
+          ],
+          [
+            "pales",
+            31
+          ],
+          [
+            "pares",
+            31
+          ],
+          [
+            "fares",
+            29
+          ],
+          [
+            "hares",
+            29
+          ],
+          [
+            "mares",
+            29
+          ],
+          [
+            "mates",
+            29
+          ],
+          [
+            "mines",
+            29
+          ],
+          [
+            "sines",
+            29
+          ]
+        ]
+      },
+      "common": {
+        "words": 3472,
+        "edges": 7240,
+        "meanDegree": 4.17,
+        "isolated": 492,
+        "isolatedShare": 0.1417,
+        "components": 631,
+        "componentsSize2Plus": 139,
+        "largestComponent": 2540,
+        "largestShare": 0.7316,
+        "secondComponent": 17,
+        "diameter": 32,
+        "diameterPairs": 1,
+        "diameterExamples": [
+          [
+            "aloud",
+            "rogue"
+          ]
+        ],
+        "diameterLadder": [
+          "aloud",
+          "cloud",
+          "clout",
+          "flout",
+          "flour",
+          "floor",
+          "flood",
+          "blood",
+          "brood",
+          "brook",
+          "crook",
+          "croon",
+          "crown",
+          "crows",
+          "crops",
+          "coops",
+          "corps",
+          "cores",
+          "sores",
+          "sorer",
+          "surer",
+          "purer",
+          "puree",
+          "purse",
+          "curse",
+          "curve",
+          "carve",
+          "calve",
+          "valve",
+          "value",
+          "vague",
+          "vogue",
+          "rogue"
+        ],
+        "meanDistance": 8.833,
+        "distanceHistogram": {
+          "1": 6835,
+          "2": 25523,
+          "3": 72347,
+          "4": 159143,
+          "5": 266544,
+          "6": 334382,
+          "7": 351448,
+          "8": 353693,
+          "9": 347504,
+          "10": 328024,
+          "11": 292948,
+          "12": 241822,
+          "13": 177853,
+          "14": 113526,
+          "15": 65839,
+          "16": 36571,
+          "17": 20143,
+          "18": 11680,
+          "19": 7381,
+          "20": 4631,
+          "21": 2807,
+          "22": 1699,
+          "23": 1024,
+          "24": 585,
+          "25": 314,
+          "26": 152,
+          "27": 62,
+          "28": 30,
+          "29": 11,
+          "30": 5,
+          "31": 3,
+          "32": 1
+        },
+        "mostConnected": [
+          [
+            "mines",
+            20
+          ],
+          [
+            "bears",
+            19
+          ],
+          [
+            "cares",
+            19
+          ],
+          [
+            "bares",
+            18
+          ],
+          [
+            "cores",
+            18
+          ],
+          [
+            "hares",
+            18
+          ],
+          [
+            "hears",
+            18
+          ],
+          [
+            "pales",
+            18
+          ],
+          [
+            "pares",
+            18
+          ],
+          [
+            "sears",
+            18
+          ]
+        ]
+      }
+    },
+    "6": {
+      "asset": {
+        "file": "/lex/en/6.txt",
+        "bytes": 108759,
+        "gzip": 50005
+      },
+      "big": {
+        "words": 15490,
+        "edges": 25271,
+        "meanDegree": 3.26,
+        "isolated": 3295,
+        "isolatedShare": 0.2127,
+        "components": 4410,
+        "componentsSize2Plus": 1115,
+        "largestComponent": 8613,
+        "largestShare": 0.556,
+        "secondComponent": 46,
+        "diameter": 41,
+        "diameterPairs": 1,
+        "diameterExamples": [
+          [
+            "bassly",
+            "efface"
+          ]
+        ],
+        "diameterLadder": [
+          "bassly",
+          "basely",
+          "barely",
+          "rarely",
+          "rarefy",
+          "rarify",
+          "rarity",
+          "parity",
+          "purity",
+          "purify",
+          "aurify",
+          "aerify",
+          "verify",
+          "verity",
+          "verite",
+          "verste",
+          "versts",
+          "verses",
+          "perses",
+          "peises",
+          "prises",
+          "prices",
+          "trices",
+          "tricks",
+          "cricks",
+          "crocks",
+          "croaks",
+          "creaks",
+          "creaky",
+          "creasy",
+          "crease",
+          "urease",
+          "unease",
+          "uncase",
+          "uncake",
+          "unmake",
+          "unmade",
+          "unlade",
+          "unlace",
+          "enlace",
+          "enface",
+          "efface"
+        ],
+        "meanDistance": 11.244,
+        "distanceHistogram": {
+          "1": 22439,
+          "2": 86288,
+          "3": 251865,
+          "4": 597422,
+          "5": 1197095,
+          "6": 1993375,
+          "7": 2672593,
+          "8": 3087227,
+          "9": 3408142,
+          "10": 3690206,
+          "11": 3770617,
+          "12": 3514608,
+          "13": 3031648,
+          "14": 2489198,
+          "15": 1969878,
+          "16": 1497612,
+          "17": 1107195,
+          "18": 806710,
+          "19": 579248,
+          "20": 410980,
+          "21": 287837,
+          "22": 199289,
+          "23": 138689,
+          "24": 97005,
+          "25": 65992,
+          "26": 42685,
+          "27": 26873,
+          "28": 17100,
+          "29": 10991,
+          "30": 6869,
+          "31": 4096,
+          "32": 2426,
+          "33": 1462,
+          "34": 865,
+          "35": 514,
+          "36": 286,
+          "37": 148,
+          "38": 75,
+          "39": 24,
+          "40": 5,
+          "41": 1
+        },
+        "mostConnected": [
+          [
+            "cowing",
+            23
+          ],
+          [
+            "stales",
+            21
+          ],
+          [
+            "baster",
+            20
+          ],
+          [
+            "batter",
+            20
+          ],
+          [
+            "billed",
+            20
+          ],
+          [
+            "bulled",
+            20
+          ],
+          [
+            "caring",
+            20
+          ],
+          [
+            "faring",
+            20
+          ],
+          [
+            "livers",
+            20
+          ],
+          [
+            "milled",
+            20
+          ]
+        ]
+      },
+      "common": {
+        "words": 5338,
+        "edges": 6571,
+        "meanDegree": 2.46,
+        "isolated": 1544,
+        "isolatedShare": 0.2892,
+        "components": 2009,
+        "componentsSize2Plus": 465,
+        "largestComponent": 1981,
+        "largestShare": 0.3711,
+        "secondComponent": 255,
+        "diameter": 31,
+        "diameterPairs": 14,
+        "diameterExamples": [
+          [
+            "babied",
+            "steady"
+          ],
+          [
+            "babier",
+            "steady"
+          ],
+          [
+            "babied",
+            "cloudy"
+          ],
+          [
+            "babied",
+            "crafty"
+          ],
+          [
+            "babied",
+            "crofts"
+          ]
+        ],
+        "diameterLadder": [
+          "babied",
+          "babies",
+          "rabies",
+          "rubies",
+          "rubier",
+          "rubber",
+          "rubbed",
+          "dubbed",
+          "dabbed",
+          "tabbed",
+          "tabled",
+          "tailed",
+          "sailed",
+          "smiled",
+          "smiles",
+          "smites",
+          "spites",
+          "spices",
+          "slices",
+          "slicks",
+          "clicks",
+          "chicks",
+          "checks",
+          "cheeks",
+          "cheers",
+          "sheers",
+          "steers",
+          "steels",
+          "steals",
+          "steams",
+          "steamy",
+          "steady"
+        ],
+        "meanDistance": 9.953,
+        "distanceHistogram": {
+          "1": 4399,
+          "2": 12669,
+          "3": 29222,
+          "4": 59106,
+          "5": 107434,
+          "6": 167438,
+          "7": 214161,
+          "8": 226490,
+          "9": 208612,
+          "10": 178265,
+          "11": 150350,
+          "12": 128083,
+          "13": 109409,
+          "14": 90768,
+          "15": 72063,
+          "16": 55565,
+          "17": 41781,
+          "18": 31259,
+          "19": 23911,
+          "20": 18334,
+          "21": 13353,
+          "22": 8911,
+          "23": 5077,
+          "24": 2505,
+          "25": 1106,
+          "26": 503,
+          "27": 230,
+          "28": 107,
+          "29": 44,
+          "30": 21,
+          "31": 14
+        },
+        "mostConnected": [
+          [
+            "bulled",
+            15
+          ],
+          [
+            "caring",
+            15
+          ],
+          [
+            "cowing",
+            15
+          ],
+          [
+            "bashes",
+            14
+          ],
+          [
+            "paring",
+            14
+          ],
+          [
+            "pulled",
+            14
+          ],
+          [
+            "seared",
+            14
+          ],
+          [
+            "stared",
+            14
+          ],
+          [
+            "backed",
+            13
+          ],
+          [
+            "bagged",
+            13
+          ]
+        ]
+      }
+    },
+    "7": {
+      "asset": {
+        "file": "/lex/en/7.txt",
+        "bytes": 189025,
+        "gzip": 81214
+      },
+      "big": {
+        "words": 23587,
+        "edges": 24539,
+        "meanDegree": 2.08,
+        "isolated": 7984,
+        "isolatedShare": 0.3385,
+        "components": 10522,
+        "componentsSize2Plus": 2538,
+        "largestComponent": 7757,
+        "largestShare": 0.3289,
+        "secondComponent": 68,
+        "diameter": 52,
+        "diameterPairs": 5,
+        "diameterExamples": [
+          [
+            "atlases",
+            "cabaret"
+          ],
+          [
+            "cabaret",
+            "effaces"
+          ],
+          [
+            "cabaret",
+            "inboxes"
+          ],
+          [
+            "cabaret",
+            "effacer"
+          ],
+          [
+            "anlagen",
+            "cabaret"
+          ]
+        ],
+        "diameterLadder": [
+          "atlases",
+          "anlases",
+          "anlaces",
+          "unlaces",
+          "unlaced",
+          "unladed",
+          "unfaded",
+          "unfaked",
+          "uncaked",
+          "uncased",
+          "uncases",
+          "uneases",
+          "ureases",
+          "creases",
+          "cresses",
+          "crosses",
+          "crosser",
+          "crosier",
+          "crozier",
+          "crazier",
+          "brazier",
+          "brakier",
+          "beakier",
+          "peakier",
+          "peckier",
+          "pickier",
+          "dickier",
+          "dickies",
+          "hickies",
+          "hackies",
+          "hackles",
+          "heckles",
+          "deckles",
+          "deciles",
+          "defiles",
+          "defiled",
+          "deviled",
+          "reviled",
+          "reveled",
+          "raveled",
+          "ravened",
+          "havened",
+          "havered",
+          "wavered",
+          "watered",
+          "catered",
+          "capered",
+          "tapered",
+          "tabered",
+          "tabored",
+          "taboret",
+          "tabaret",
+          "cabaret"
+        ],
+        "meanDistance": 17.481,
+        "distanceHistogram": {
+          "1": 18359,
+          "2": 56244,
+          "3": 133839,
+          "4": 272570,
+          "5": 466029,
+          "6": 615145,
+          "7": 684896,
+          "8": 756099,
+          "9": 879121,
+          "10": 1064058,
+          "11": 1276983,
+          "12": 1466645,
+          "13": 1579407,
+          "14": 1604668,
+          "15": 1578652,
+          "16": 1529462,
+          "17": 1494385,
+          "18": 1502039,
+          "19": 1547108,
+          "20": 1582296,
+          "21": 1547384,
+          "22": 1426275,
+          "23": 1240744,
+          "24": 1037442,
+          "25": 864801,
+          "26": 731956,
+          "27": 621037,
+          "28": 524600,
+          "29": 440444,
+          "30": 365290,
+          "31": 294927,
+          "32": 231973,
+          "33": 178943,
+          "34": 135527,
+          "35": 99324,
+          "36": 71685,
+          "37": 51531,
+          "38": 36893,
+          "39": 25618,
+          "40": 17154,
+          "41": 11323,
+          "42": 7492,
+          "43": 4821,
+          "44": 2942,
+          "45": 1685,
+          "46": 905,
+          "47": 462,
+          "48": 239,
+          "49": 126,
+          "50": 70,
+          "51": 23,
+          "52": 5
+        },
+        "mostConnected": [
+          [
+            "bagging",
+            18
+          ],
+          [
+            "barking",
+            18
+          ],
+          [
+            "bulling",
+            18
+          ],
+          [
+            "hasting",
+            18
+          ],
+          [
+            "masting",
+            18
+          ],
+          [
+            "wailing",
+            18
+          ],
+          [
+            "basting",
+            17
+          ],
+          [
+            "batters",
+            17
+          ],
+          [
+            "billing",
+            17
+          ],
+          [
+            "helling",
+            17
+          ]
+        ]
+      },
+      "common": {
+        "words": 6789,
+        "edges": 5736,
+        "meanDegree": 1.69,
+        "isolated": 2810,
+        "isolatedShare": 0.4139,
+        "components": 3534,
+        "componentsSize2Plus": 724,
+        "largestComponent": 842,
+        "largestShare": 0.124,
+        "secondComponent": 552,
+        "diameter": 35,
+        "diameterPairs": 1,
+        "diameterExamples": [
+          [
+            "cradles",
+            "sheaves"
+          ]
+        ],
+        "diameterLadder": [
+          "cradles",
+          "cradled",
+          "crawled",
+          "trawled",
+          "trailed",
+          "trained",
+          "brained",
+          "braised",
+          "braises",
+          "brasses",
+          "grasses",
+          "glasses",
+          "classes",
+          "clashes",
+          "crashes",
+          "crashed",
+          "crushed",
+          "crusted",
+          "crested",
+          "created",
+          "creaked",
+          "croaked",
+          "cloaked",
+          "clocked",
+          "clacked",
+          "slacked",
+          "stacked",
+          "stalked",
+          "stalled",
+          "stilled",
+          "spilled",
+          "spelled",
+          "shelled",
+          "shelved",
+          "shelves",
+          "sheaves"
+        ],
+        "meanDistance": 6.494,
+        "distanceHistogram": {
+          "1": 2384,
+          "2": 7305,
+          "3": 16400,
+          "4": 33011,
+          "5": 57743,
+          "6": 75041,
+          "7": 65698,
+          "8": 42538,
+          "9": 24003,
+          "10": 12593,
+          "11": 6370,
+          "12": 3601,
+          "13": 2386,
+          "14": 1917,
+          "15": 1462,
+          "16": 906,
+          "17": 412,
+          "18": 172,
+          "19": 65,
+          "20": 34,
+          "21": 14,
+          "22": 5,
+          "23": 1
+        },
+        "mostConnected": [
+          [
+            "searing",
+            17
+          ],
+          [
+            "bulling",
+            14
+          ],
+          [
+            "hearing",
+            14
+          ],
+          [
+            "bailing",
+            13
+          ],
+          [
+            "basting",
+            13
+          ],
+          [
+            "bearing",
+            13
+          ],
+          [
+            "bending",
+            13
+          ],
+          [
+            "betting",
+            13
+          ],
+          [
+            "fending",
+            13
+          ],
+          [
+            "fulling",
+            13
+          ]
+        ]
+      }
+    }
+  }
+}
